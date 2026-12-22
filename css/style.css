@@ -1,7 +1,7 @@
 /******************************************************************************
 *
 * NCAIAC 2027
-* Main Stylesheet
+* Stylesheet
 *
 ******************************************************************************/
 
@@ -12,7 +12,8 @@
 :root{
 
     --primary:#2ecc71;
-    --secondary:#003366;
+    #--secondary:#003366;
+	--secondary: #000000;
     --light:#f8f9fa;
     --dark:#212529;
     --gray:#6c757d;
@@ -744,12 +745,17 @@ Countdown
 
 @keyframes alertSlideDown {
     from {
-        opacity: 0;
-        transform: translate(-50%, -30px);
+        top: -40px;
     }
     to {
-        opacity: 1;
-        transform: translate(-50%, 0);
+        top: 20px;
     }
 }
 
+.alert-primary {
+    background-color: #e6f5ef;
+}
+
+.alert-secondary {
+    background: none;
+}
